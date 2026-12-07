@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "954127350985",
+    "project_id": "findaroom-119c0",
+    "storage_bucket": "findaroom-119c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:954127350985:android:c5ad3d53ffbbf9d32a2118",
+        "android_client_info": {
+          "package_name": "com.findaroomsa.rentroom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfBN-r7foJn16M1I9klqxx2nvcGanBvJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
